@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+
+# Environments
+.env
+model_cache/
+node_modules/
+frontend/dist/
+uploads/
+reports/
+backend/uploads/
+backend/reports/
